@@ -18,3 +18,7 @@ Python script that organizes files into categorized folders.
 
 ## Note
 Always backup files before running. Script moves files to new folders.
+
+## Inspirations
+https://blog.devgenius.io/python-for-beginners-how-to-write-a-simple-file-organizer-code-fd6a12eb4b3d
+https://www.spsanderson.com/steveondata/posts/2025-07-30/
